@@ -10,7 +10,9 @@ import {
   TextSectionTitle,
   TextSectionContent,
 } from "@/components/text-section";
+import { Button } from "@/components/ui/button";
 import { InstagramButton, LinkedInButton } from "@/components/social-button";
+import { ArrowUpRight } from "lucide-react";
 import Link from "next/link";
 
 interface FaqItem {
@@ -81,37 +83,44 @@ export default function ResponsiveLayout() {
                   <img src="whitesmall.png" alt="" className="h-auto w-14" />
                 </ColSection>
                 <ColSection width={2}>
-                  <p className="size-5 w-full">
-                    A 36-hour hackathon based in Toronto where secondary and
-                    post-secondary students, from first-time hackers to seasoned
-                    builders, team up to solve real-world problems and shape
-                    tomorrow&apos;s technology.
+                  <p className="w-full text-xl leading-7">
+                    A 36-hour hackathon based in Markham where high school students will team up to solve real-world problems and shape tomorrow&apos;s technology.
                   </p>
+                  <div className="mt-5">
+                    <Button
+                      variant="launchpad-inactive"
+                      className="w-fit border border-[rgba(48,242,242,0.2)] backdrop-blur-[25px] hover:border-[rgba(48,242,242,0.4)]"
+                      asChild
+                    >
+                      <a
+                        href="https://docs.google.com/forms/d/e/1FAIpQLSd9XBexzOmOguwpScbZ3if5TdPWcsCFH4JQUxdswQCVUR0L4A/viewform?usp=sharing&ouid=111423343824538140928"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
+                        Apply to be an organizer
+                        <ArrowUpRight aria-hidden="true" className="size-4" />
+                      </a>
+                    </Button>
+                  </div>
                 </ColSection>
                 <ColSection width={1} />
                 <ColSection width={1}></ColSection>
               </div>
               <div className="flex items-start self-stretch">
                 <ColSection width={1} offset="1.5rem">
-                  July 4 - 6, 2025
+                  July 2 - 4, 2026
                 </ColSection>
                 <ColSection
                   width={1}
                   offset="1.5rem"
                   className="hidden tablet:flex"
-                >
-                  Myhal Centre for Engineering Innovation and Entrepreneurship
-                  <br />
-                  55 St George St
-                  <br />
-                  Toronto, Ontario
-                </ColSection>
+                />
                 <ColSection width={1} offset="1.5rem" />
                 <ColSection width={1} offset="1.5rem" />
                 <ColSection width={1}>
                   <p className="text-right">
                     Presented by <br />
-                    Power Unit Youth Organization x UTMIST
+                    Power Unit Youth Organization
                   </p>
                 </ColSection>
               </div>
@@ -126,26 +135,39 @@ export default function ResponsiveLayout() {
               />
 
               <div className="self-stretch">
-                <p className="text-justify text-white text-base font-extralight font-['DM_Sans'] leading-none">
-                  A 36-hour hackathon based in Toronto where secondary and
-                  post-secondary students, from first-time hackers to seasoned
-                  builders, team up to solve real-world problems and shape
-                  tomorrow&apos;s technology.
+                <p className="text- justify text-white text-base font-extralight font-['DM_Sans'] leading-none">
+                  A 36-hour hackathon based in Markham where high school students will team up to solve real-world problems and shape tomorrow&apos;s technology.
                 </p>
+                <div className="mt-5">
+                  <Button
+                    variant="launchpad-inactive"
+                    className="w-fit border border-[rgba(48,242,242,0.2)] backdrop-blur-[25px] hover:border-[rgba(48,242,242,0.4)]"
+                    asChild
+                  >
+                    <a
+                      href="https://docs.google.com/forms/d/e/1FAIpQLSd9XBexzOmOguwpScbZ3if5TdPWcsCFH4JQUxdswQCVUR0L4A/viewform?usp=sharing&ouid=111423343824538140928"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      Apply to be an organizer
+                      <ArrowUpRight aria-hidden="true" className="size-4" />
+                    </a>
+                  </Button>
+                </div>
               </div>
 
               <div className="self-stretch">
                 <p className="text-right text-white text-base font-normal font-['DM_Sans'] leading-none">
                   Presented by
                   <br />
-                  Power Unit Youth Organization x UTMIST
+                  Power Unit Youth Organization
                 </p>
               </div>
 
               <div className="self-stretch flex justify-between items-start">
                 <div className="flex-1">
                   <p className="text-white text-base font-normal font-['DM_Sans'] leading-none">
-                    July 4 - 6, 2025
+                    July 2 - 4, 2026
                   </p>
                 </div>
                 <div className="flex-1 text-right">
@@ -191,8 +213,8 @@ export default function ResponsiveLayout() {
                 hack404?
               </TextSectionTitle>
               <TextSectionContent>
-                Hack404 is a 36-hour hackathon in Toronto, ON. We&apos;re hoping
-                to bring together 200 students who are passionate about learning
+                Hack404 is a 36-hour hackathon in Markham, ON. We&apos;re hoping
+                to bring together ~200 students who are passionate about learning
                 and building to create projects that excite them. We&apos;re
                 focused on our three pillars: education, innovation, and
                 community.
@@ -276,8 +298,8 @@ export default function ResponsiveLayout() {
                 hack404?
               </TextSectionTitle>
               <TextSectionContent>
-                Hack404 is a 36-hour hackathon in Toronto, ON. We&apos;re hoping
-                to bring together 200 students who are passionate about learning
+                Hack404 is a 36-hour hackathon in Markham, ON. We&apos;re hoping
+                to bring together ~200 students who are passionate about learning
                 and building to create projects that excite them. We&apos;re
                 focused on our three pillars: education, innovation, and
                 community.
