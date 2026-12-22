@@ -108,7 +108,7 @@ export default function ResponsiveLayout() {
               </div>
               <div className="flex items-start self-stretch">
                 <ColSection width={1} offset="1.5rem">
-                  July 2 - 4, 2026
+                  July 2 - 4, 2027
                 </ColSection>
                 <ColSection
                   width={1}
@@ -167,7 +167,7 @@ export default function ResponsiveLayout() {
               <div className="self-stretch flex justify-between items-start">
                 <div className="flex-1">
                   <p className="text-white text-base font-normal font-['DM_Sans'] leading-none">
-                    July 2 - 4, 2026
+                    July 2 - 4, 2027
                   </p>
                 </div>
                 <div className="flex-1 text-right">
