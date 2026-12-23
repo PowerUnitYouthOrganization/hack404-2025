@@ -172,7 +172,7 @@ export default function ResponsiveLayout() {
                 </div>
                 <div className="flex-1 text-right">
                   <p className="text-white text-base font-normal font-['DM_Sans'] leading-none">
-                    Greater Toronto Area
+                    Markham, Ontario
                   </p>
                 </div>
               </div>
